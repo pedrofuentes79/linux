@@ -1807,6 +1807,9 @@ ASAHI_TESTS = {
                                    'bring-up-left-stopped-ports',
                                    'give-up-with-clock',
                                    'resume-port-up-noirq',
+                                   'keep-port-without-bridge',
+                                   'keep-function-without-config',
+                                   'failed-port-irq-on',
                                    'irq-on-for-dead-port',
                                    'irq-on-after-refusal'), []),
     'pcie-apple-storm-guard-tests.py': [([], PASS)]
